@@ -1,0 +1,49 @@
+body {
+    background-image: url(cafe.webp);
+}
+
+h1 {
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h2 {
+    text-align: center;
+    color: black;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-style: italic;
+
+
+}
+
+.caixa-nome {
+    background: rgb(255, 254, 240);
+    width: 30%;
+    /*largura*/
+    height: 560px;
+    /*Altura*/
+    position: absolute;
+    /*Posicionamento*/
+    top: 240px;
+    /*Distância do topo da tela (em pixels)*/
+    left: 665px;
+    /*Distância da esquerda da tela (em pixels)*/
+    border-radius: 29px;
+    /*Arredondamento da borda*/
+    padding: 1%;
+}
+
+button{
+background-color: blanchedalmond;
+color: maroon;
+border-radius: 15px;
+padding: 3px 53px;
+    
+}
+
+.resultado{
+
+    margin-top: 10%;
+    color: maroon;
+    font-size: 14;
+}
